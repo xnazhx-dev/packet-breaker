@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(51, 65, 85, 0.7);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(71, 85, 105, 0.9);
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 142 76% 36%;
+    --card: 0 0% 100%;
+    --card-foreground: 142 76% 36%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 142 76% 36%;
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 142 40% 96%;
+    --secondary-foreground: 142 76% 36%;
+    --muted: 142 20% 96%;
+    --muted-foreground: 142 24% 45%;
+    --accent: 142 40% 96%;
+    --accent-foreground: 142 76% 36%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 142 20% 90%;
+    --input: 142 20% 90%;
+    --ring: 142 76% 36%;
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 142 20% 8%;
+    --foreground: 142 40% 98%;
+    --card: 142 20% 10%;
+    --card-foreground: 142 40% 98%;
+    --popover: 142 20% 10%;
+    --popover-foreground: 142 40% 98%;
+    --primary: 142 76% 36%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 142 20% 20%;
+    --secondary-foreground: 142 40% 98%;
+    --muted: 142 20% 20%;
+    --muted-foreground: 142 20% 65%;
+    --accent: 142 20% 20%;
+    --accent-foreground: 142 40% 98%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 142 20% 20%;
+    --input: 142 20% 20%;
+    --ring: 142 76% 36%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
